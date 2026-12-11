@@ -4,9 +4,16 @@ class Lado < Formula
   version "0.1.0"
   license "MIT"
 
+  # One universal binary serves both architectures.
   on_macos do
-    url "https://github.com/axxyhtrx/lado/releases/download/v0.1.0/lado-macos-universal.tar.gz"
-    sha256 "0c56f6c4d894b7f8dc8cd80bdd0963924a392e8de99579aa860cc042a2ea86a9"
+    on_arm do
+      url "https://github.com/axxyhtrx/lado/releases/download/v0.1.0/lado-macos-universal.tar.gz"
+      sha256 "0c56f6c4d894b7f8dc8cd80bdd0963924a392e8de99579aa860cc042a2ea86a9"
+    end
+    on_intel do
+      url "https://github.com/axxyhtrx/lado/releases/download/v0.1.0/lado-macos-universal.tar.gz"
+      sha256 "0c56f6c4d894b7f8dc8cd80bdd0963924a392e8de99579aa860cc042a2ea86a9"
+    end
   end
 
   on_linux do
