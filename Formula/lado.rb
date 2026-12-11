@@ -1,7 +1,6 @@
 class Lado < Formula
   desc "Side-by-side diff of two files with changed words highlighted"
   homepage "https://github.com/axxyhtrx/lado"
-  version "0.1.0"
   license "MIT"
 
   # One universal binary serves both architectures.
