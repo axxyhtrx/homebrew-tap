@@ -6,23 +6,23 @@ class Lado < Formula
   # One universal binary serves both architectures.
   on_macos do
     on_arm do
-      url "https://github.com/axxyhtrx/lado/releases/download/v0.1.0/lado-macos-universal.tar.gz"
-      sha256 "0c56f6c4d894b7f8dc8cd80bdd0963924a392e8de99579aa860cc042a2ea86a9"
+      url "https://github.com/axxyhtrx/lado/releases/download/v0.2.0/lado-macos-universal.tar.gz"
+      sha256 "45c4e4eb9e45451c990f0370f28db554c1d91a797e28e9bb132c76eec811ee9c"
     end
     on_intel do
-      url "https://github.com/axxyhtrx/lado/releases/download/v0.1.0/lado-macos-universal.tar.gz"
-      sha256 "0c56f6c4d894b7f8dc8cd80bdd0963924a392e8de99579aa860cc042a2ea86a9"
+      url "https://github.com/axxyhtrx/lado/releases/download/v0.2.0/lado-macos-universal.tar.gz"
+      sha256 "45c4e4eb9e45451c990f0370f28db554c1d91a797e28e9bb132c76eec811ee9c"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/axxyhtrx/lado/releases/download/v0.1.0/lado-linux-x86_64.tar.gz"
-      sha256 "286f0f99d97ea19a47dea5187a78ab3a0083c23949a2fb39659d843421c1f0ee"
+      url "https://github.com/axxyhtrx/lado/releases/download/v0.2.0/lado-linux-x86_64.tar.gz"
+      sha256 "a52c18f14dfa471ae504072d4395d8a0786adf0f13dd08b69890545ee4bf98cd"
     end
     on_arm do
-      url "https://github.com/axxyhtrx/lado/releases/download/v0.1.0/lado-linux-aarch64.tar.gz"
-      sha256 "33006f6e4fd5d2c4f9c8aa4335a11ebc1fd9c588c0c3be16f6797de32039886f"
+      url "https://github.com/axxyhtrx/lado/releases/download/v0.2.0/lado-linux-aarch64.tar.gz"
+      sha256 "cdcf9eaef2032368e02cc3ec08ef651cb107fedd62006375ee419605179e3b0f"
     end
   end
 
